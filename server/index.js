@@ -26,9 +26,9 @@ app.use(express.json());
 app.use(cookieParser());
 app.use(
     cors({
-        origin:"https://studynotion-backend-f5ws.onrender.com",
-        credentials:true,
-    })
+		origin: "*",
+		credentials: true,
+	})
 )
 
 app.use(
