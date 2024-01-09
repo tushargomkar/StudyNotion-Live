@@ -436,7 +436,7 @@ const CourseDetails = () => {
         </div>
       </div>
       {/* <Footer /> */}
-      {confirmationModal && <ConfirmationModal modalData={confirmationModal} />}
+      {confirmationModal && <ConfirmationModal modelData={confirmationModal} />}
   </>
   )
 }
